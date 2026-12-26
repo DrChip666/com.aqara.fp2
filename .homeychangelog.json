@@ -42,5 +42,9 @@
   "2.1.4": {
     "en": "Fixes that the app could keep using an old network port after the FP2 restarted.",
     "da": "Retter, at appen kunne blive ved med at bruge en gammel netværksport, efter FP2 var genstartet."
+  },
+  "2.1.5": {
+    "en": "More reliable reconnecting: a failed connection attempt no longer leaves an open connection on the FP2.",
+    "da": "Mere stabil genopkobling: et mislykket forsøg efterlader ikke længere en åben forbindelse på FP2."
   }
 }
